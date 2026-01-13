@@ -1,0 +1,87 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  }
+  
+  body {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+  }
+  
+  .stopwatch-container {
+    background: #ffffff;
+    padding: 32px 40px;
+    border-radius: 16px;
+    width: 320px;
+    text-align: center;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
+  }
+  
+  .title {
+    font-size: 22px;
+    font-weight: 600;
+    margin-bottom: 20px;
+    color: #333;
+  }
+  
+  .time {
+    font-size: 42px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 28px;
+    color: #111;
+  }
+  
+  .time span {
+    min-width: 50px;
+    display: inline-block;
+  }
+  
+  .btns {
+    display: flex;
+    gap: 12px;
+    justify-content: center;
+  }
+  
+  .btns button {
+    flex: 1;
+    padding: 10px 0;
+    border: none;
+    border-radius: 10px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: transform 0.2s ease, box-shadow 0.2s ease, opacity 0.2s;
+  }
+  
+  .start {
+    background: #22c55e;
+    color: #fff;
+  }
+  
+  .stop {
+    background: #ef4444;
+    color: #fff;
+  }
+  
+  .reset {
+    background: #3b82f6;
+    color: #fff;
+  }
+  
+  .btns button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+    opacity: 0.95;
+  }
+  
+  .btns button:active {
+    transform: translateY(0);
+    box-shadow: none;
+  }
+  
